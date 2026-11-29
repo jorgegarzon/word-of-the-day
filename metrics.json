@@ -24,8 +24,9 @@
     "score": 23.42,
     "provisional": false,
     "low_sample": false,
-    "age_days": 20,
-    "updated": "2026-11-28T04:40:00Z"
+    "age_days": 21,
+    "updated": "2026-11-28T04:40:00Z",
+    "stale_note": "2026-11-28 run: Metricool reels analytics returned no rows (Instagram/Facebook disconnected); stats unchanged since \"updated\""
   },
   {
     "word": "petrichor",
@@ -59,8 +60,9 @@
     "score": 17.13,
     "provisional": false,
     "low_sample": false,
-    "age_days": 19,
-    "updated": "2026-11-28T04:40:00Z"
+    "age_days": 20,
+    "updated": "2026-11-28T04:40:00Z",
+    "stale_note": "2026-11-28 run: Metricool reels analytics returned no rows (Instagram/Facebook disconnected); stats unchanged since \"updated\""
   },
   {
     "word": "flabbergasted",
@@ -94,8 +96,9 @@
     "score": 9.85,
     "provisional": false,
     "low_sample": false,
-    "age_days": 18,
-    "updated": "2026-11-28T04:40:00Z"
+    "age_days": 19,
+    "updated": "2026-11-28T04:40:00Z",
+    "stale_note": "2026-11-28 run: Metricool reels analytics returned no rows (Instagram/Facebook disconnected); stats unchanged since \"updated\""
   },
   {
     "word": "bamboozle",
@@ -129,8 +132,9 @@
     "score": 30.52,
     "provisional": false,
     "low_sample": false,
-    "age_days": 17,
-    "updated": "2026-11-28T04:40:00Z"
+    "age_days": 18,
+    "updated": "2026-11-28T04:40:00Z",
+    "stale_note": "2026-11-28 run: Metricool reels analytics returned no rows (Instagram/Facebook disconnected); stats unchanged since \"updated\""
   },
   {
     "word": "skedaddle",
@@ -164,8 +168,9 @@
     "score": 8.85,
     "provisional": false,
     "low_sample": false,
-    "age_days": 16,
-    "updated": "2026-11-28T04:40:00Z"
+    "age_days": 17,
+    "updated": "2026-11-28T04:40:00Z",
+    "stale_note": "2026-11-28 run: Metricool reels analytics returned no rows (Instagram/Facebook disconnected); stats unchanged since \"updated\""
   },
   {
     "word": "shenanigans",
@@ -199,8 +204,9 @@
     "score": 9.09,
     "provisional": false,
     "low_sample": false,
-    "age_days": 15,
-    "updated": "2026-11-28T04:40:00Z"
+    "age_days": 16,
+    "updated": "2026-11-28T04:40:00Z",
+    "stale_note": "2026-11-28 run: Metricool reels analytics returned no rows (Instagram/Facebook disconnected); stats unchanged since \"updated\""
   },
   {
     "word": "dillydally",
@@ -234,8 +240,9 @@
     "score": 9.85,
     "provisional": false,
     "low_sample": false,
-    "age_days": 14,
-    "updated": "2026-11-28T04:40:00Z"
+    "age_days": 15,
+    "updated": "2026-11-28T04:40:00Z",
+    "stale_note": "2026-11-28 run: Metricool reels analytics returned no rows (Instagram/Facebook disconnected); stats unchanged since \"updated\""
   },
   {
     "word": "persnickety",
@@ -269,8 +276,9 @@
     "score": 24.23,
     "provisional": false,
     "low_sample": true,
-    "age_days": 13,
-    "updated": "2026-11-28T04:40:00Z"
+    "age_days": 14,
+    "updated": "2026-11-28T04:40:00Z",
+    "stale_note": "2026-11-28 run: Metricool reels analytics returned no rows (Instagram/Facebook disconnected); stats unchanged since \"updated\""
   },
   {
     "word": "gallivant",
@@ -304,8 +312,9 @@
     "score": 40.25,
     "provisional": false,
     "low_sample": true,
-    "age_days": 12,
-    "updated": "2026-11-28T04:40:00Z"
+    "age_days": 13,
+    "updated": "2026-11-28T04:40:00Z",
+    "stale_note": "2026-11-28 run: Metricool reels analytics returned no rows (Instagram/Facebook disconnected); stats unchanged since \"updated\""
   },
   {
     "word": "lackadaisical",
@@ -339,8 +348,9 @@
     "score": 17.02,
     "provisional": false,
     "low_sample": false,
-    "age_days": 11,
-    "updated": "2026-11-28T04:40:00Z"
+    "age_days": 12,
+    "updated": "2026-11-28T04:40:00Z",
+    "stale_note": "2026-11-28 run: Metricool reels analytics returned no rows (Instagram/Facebook disconnected); stats unchanged since \"updated\""
   },
   {
     "word": "cantankerous",
@@ -374,8 +384,9 @@
     "score": 9.72,
     "provisional": false,
     "low_sample": false,
-    "age_days": 10,
-    "updated": "2026-11-28T04:40:00Z"
+    "age_days": 11,
+    "updated": "2026-11-28T04:40:00Z",
+    "stale_note": "2026-11-28 run: Metricool reels analytics returned no rows (Instagram/Facebook disconnected); stats unchanged since \"updated\""
   },
   {
     "word": "malarkey",
@@ -409,8 +420,9 @@
     "score": 18.13,
     "provisional": false,
     "low_sample": false,
-    "age_days": 9,
-    "updated": "2026-11-28T04:40:00Z"
+    "age_days": 10,
+    "updated": "2026-11-28T04:40:00Z",
+    "stale_note": "2026-11-28 run: Metricool reels analytics returned no rows (Instagram/Facebook disconnected); stats unchanged since \"updated\""
   },
   {
     "word": "whippersnapper",
@@ -444,8 +456,9 @@
     "score": 17.0,
     "provisional": false,
     "low_sample": false,
-    "age_days": 8,
-    "updated": "2026-11-28T04:40:00Z"
+    "age_days": 9,
+    "updated": "2026-11-28T04:40:00Z",
+    "stale_note": "2026-11-28 run: Metricool reels analytics returned no rows (Instagram/Facebook disconnected); stats unchanged since \"updated\""
   },
   {
     "word": "nincompoop",
@@ -479,8 +492,9 @@
     "score": 15.39,
     "provisional": false,
     "low_sample": false,
-    "age_days": 7,
-    "updated": "2026-11-28T04:40:00Z"
+    "age_days": 8,
+    "updated": "2026-11-28T04:40:00Z",
+    "stale_note": "2026-11-28 run: Metricool reels analytics returned no rows (Instagram/Facebook disconnected); stats unchanged since \"updated\""
   },
   {
     "word": "rigmarole",
@@ -514,8 +528,9 @@
     "score": 17.82,
     "provisional": false,
     "low_sample": false,
-    "age_days": 6,
-    "updated": "2026-11-28T04:40:00Z"
+    "age_days": 7,
+    "updated": "2026-11-28T04:40:00Z",
+    "stale_note": "2026-11-28 run: Metricool reels analytics returned no rows (Instagram/Facebook disconnected); stats unchanged since \"updated\""
   },
   {
     "word": "hornswoggle",
@@ -549,8 +564,9 @@
     "score": 0.39,
     "provisional": false,
     "low_sample": true,
-    "age_days": 4,
-    "updated": "2026-11-28T04:40:00Z"
+    "age_days": 5,
+    "updated": "2026-11-28T04:40:00Z",
+    "stale_note": "2026-11-28 run: Metricool reels analytics returned no rows (Instagram/Facebook disconnected); stats unchanged since \"updated\""
   },
   {
     "word": "hobnob",
@@ -584,8 +600,9 @@
     "score": 0.68,
     "provisional": false,
     "low_sample": false,
-    "age_days": 4,
-    "updated": "2026-11-28T04:40:00Z"
+    "age_days": 5,
+    "updated": "2026-11-28T04:40:00Z",
+    "stale_note": "2026-11-28 run: Metricool reels analytics returned no rows (Instagram/Facebook disconnected); stats unchanged since \"updated\""
   },
   {
     "word": "higgledy-piggledy",
@@ -620,8 +637,9 @@
     "score": 0.14,
     "provisional": false,
     "low_sample": true,
-    "age_days": 3,
-    "updated": "2026-11-28T04:40:00Z"
+    "age_days": 4,
+    "updated": "2026-11-28T04:40:00Z",
+    "stale_note": "2026-11-28 run: Metricool reels analytics returned no rows (Instagram/Facebook disconnected); stats unchanged since \"updated\""
   },
   {
     "word": "mollycoddle",
@@ -653,11 +671,12 @@
     },
     "tiktok": null,
     "score": 25.4,
-    "provisional": true,
+    "provisional": false,
     "low_sample": true,
-    "age_days": 2,
+    "age_days": 3,
     "updated": "2026-11-28T04:40:00Z",
-    "ab_test": "v3-vs-v2 (from 2026-11-24)"
+    "ab_test": "v3-vs-v2 (from 2026-11-24)",
+    "stale_note": "2026-11-28 run: Metricool reels analytics returned no rows (Instagram/Facebook disconnected); stats unchanged since \"updated\""
   },
   {
     "word": "gobsmacked",
@@ -692,7 +711,8 @@
     "score": 0.46,
     "provisional": true,
     "low_sample": true,
-    "age_days": 1,
-    "updated": "2026-11-28T04:40:00Z"
+    "age_days": 2,
+    "updated": "2026-11-28T04:40:00Z",
+    "stale_note": "2026-11-28 run: Metricool reels analytics returned no rows (Instagram/Facebook disconnected); stats unchanged since \"updated\""
   }
 ]

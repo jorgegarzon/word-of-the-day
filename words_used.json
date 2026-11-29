@@ -429,7 +429,7 @@
     "word": "bumbershoot",
     "date": "2026-11-28",
     "number": 24,
-    "posted": "scheduled",
+    "posted": "failed",
     "hook_style": "surprise",
     "hook": "This sounds like a clown's cannon. It's not 🤡",
     "caption": "This sounds like a clown's cannon. It's not 🤡\n\nGuess before the reveal 👀 A, B or C?\n\nFollow @canyouguessthisword for tomorrow's word\n\n#wordoftheday #vocabulary #englishwords #learnenglish #rainyday",
@@ -441,7 +441,8 @@
     "format": "v3-5.4s",
     "rerendered": "2026-11-23",
     "planner_url": "https://app.metricool.com/planner/calendar?blogId=7951497&openWithPostUuid=-8098037715270809892",
-    "ab_test": "v3-vs-v2 (from 2026-11-24)"
+    "ab_test": "v3-vs-v2 (from 2026-11-24)",
+    "failed_reason": "Metricool 2026-11-28 run: instagram ERROR \"Instagram was disconnected\"; facebook ERROR \"No Facebook page connected\""
   },
   {
     "word": "flibbertigibbet",
