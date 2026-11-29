@@ -429,20 +429,26 @@
     "word": "bumbershoot",
     "date": "2026-11-28",
     "number": 24,
-    "posted": "failed",
+    "posted": "scheduled",
     "hook_style": "surprise",
     "hook": "This sounds like a clown's cannon. It's not 🤡",
     "caption": "This sounds like a clown's cannon. It's not 🤡\n\nGuess before the reveal 👀 A, B or C?\n\nFollow @canyouguessthisword for tomorrow's word\n\n#wordoftheday #vocabulary #englishwords #learnenglish #rainyday",
     "first_comment": "Us losing our 7th bumbershoot this year ☔",
-    "publish_at": "2026-11-28T13:00:00-06:00",
+    "publish_at": "2026-11-29T19:00:00-06:00",
     "file": "videos/wotd-2026-11-28-bumbershoot-v3.mp4",
     "verified": "merriam-webster.com",
-    "metricool_uuid": "-8098037715270809892",
+    "metricool_uuid": "6149526581143355597",
     "format": "v3-5.4s",
     "rerendered": "2026-11-23",
-    "planner_url": "https://app.metricool.com/planner/calendar?blogId=7951497&openWithPostUuid=-8098037715270809892",
+    "planner_url": "https://app.metricool.com/planner/calendar?blogId=7951497&openWithPostUuid=6149526581143355597",
     "ab_test": "v3-vs-v2 (from 2026-11-24)",
-    "failed_reason": "Metricool 2026-11-28 run: instagram ERROR \"Instagram was disconnected\"; facebook ERROR \"No Facebook page connected\""
+    "first_attempt": {
+      "metricool_uuid": "-8098037715270809892",
+      "publish_at": "2026-11-28T13:00:00-06:00",
+      "result": "failed on both networks",
+      "failed_reason": "Instagram ERROR \"Instagram was disconnected\"; Facebook ERROR \"No Facebook page connected\""
+    },
+    "retry_note": "Repost requested by Jorge on 2026-11-29 after reconnecting Metricool"
   },
   {
     "word": "flibbertigibbet",
@@ -453,14 +459,21 @@
     "hook": "This sounds like a goblin. It's not 👺",
     "caption": "This sounds like a goblin. It's not 👺\n\nGuess before the reveal 👀 A, B or C?\n\nFollow @canyouguessthisword for tomorrow's word\n\n#wordoftheday #vocabulary #englishwords #learnenglish #besties",
     "first_comment": "Us, the flibbertigibbet who started 6 new hobbies this year 🎨",
-    "publish_at": "2026-11-29T13:00:00-06:00",
+    "publish_at": "2026-11-29T16:05:00-06:00",
     "file": "videos/wotd-2026-11-29-flibbertigibbet-v2.mp4",
     "verified": "merriam-webster.com",
-    "metricool_uuid": "-2525596444648912076",
+    "metricool_uuid": "3526462435667690049",
     "format": "v2-6.6s",
     "rerendered": "2026-11-19",
-    "planner_url": "https://app.metricool.com/planner/calendar?blogId=7951497&openWithPostUuid=-2525596444648912076",
-    "ab_test": "v3-vs-v2 (from 2026-11-24)"
+    "planner_url": "https://app.metricool.com/planner/calendar?blogId=7951497&openWithPostUuid=3526462435667690049",
+    "ab_test": "v3-vs-v2 (from 2026-11-24)",
+    "first_attempt": {
+      "metricool_uuid": "-2525596444648912076",
+      "publish_at": "2026-11-29T13:00:00-06:00",
+      "result": "failed on both networks",
+      "failed_reason": "Instagram ERROR \"Instagram was disconnected\"; Facebook ERROR \"No Facebook page connected\""
+    },
+    "retry_note": "Repost requested by Jorge on 2026-11-29 after reconnecting Metricool"
   },
   {
     "word": "curmudgeon",
