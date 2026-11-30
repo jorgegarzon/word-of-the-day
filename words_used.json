@@ -429,7 +429,7 @@
     "word": "bumbershoot",
     "date": "2026-11-28",
     "number": 24,
-    "posted": "scheduled",
+    "posted": "published",
     "hook_style": "surprise",
     "hook": "This sounds like a clown's cannon. It's not 🤡",
     "caption": "This sounds like a clown's cannon. It's not 🤡\n\nGuess before the reveal 👀 A, B or C?\n\nFollow @canyouguessthisword for tomorrow's word\n\n#wordoftheday #vocabulary #englishwords #learnenglish #rainyday",
@@ -448,13 +448,17 @@
       "result": "failed on both networks",
       "failed_reason": "Instagram ERROR \"Instagram was disconnected\"; Facebook ERROR \"No Facebook page connected\""
     },
-    "retry_note": "Repost requested by Jorge on 2026-11-29 after reconnecting Metricool"
+    "retry_note": "Repost requested by Jorge on 2026-11-29 after reconnecting Metricool",
+    "instagram_url": "https://www.instagram.com/reel/DgWLpIGBMjZ/",
+    "facebook_url": "https://facebook.com/reel/1883599162660190",
+    "published_at": "2026-11-29T19:00:00-06:00",
+    "publish_note": "Metricool (repost uuid) shows both providers PUBLISHED with public URLs; reel not yet in IG reels analytics at 2026-11-29 23:40 ET (sync lag); not yet in FB reels analytics either; published_at is the scheduled time"
   },
   {
     "word": "flibbertigibbet",
     "date": "2026-11-29",
     "number": 25,
-    "posted": "scheduled",
+    "posted": "published",
     "hook_style": "surprise",
     "hook": "This sounds like a goblin. It's not 👺",
     "caption": "This sounds like a goblin. It's not 👺\n\nGuess before the reveal 👀 A, B or C?\n\nFollow @canyouguessthisword for tomorrow's word\n\n#wordoftheday #vocabulary #englishwords #learnenglish #besties",
@@ -473,7 +477,11 @@
       "result": "failed on both networks",
       "failed_reason": "Instagram ERROR \"Instagram was disconnected\"; Facebook ERROR \"No Facebook page connected\""
     },
-    "retry_note": "Repost requested by Jorge on 2026-11-29 after reconnecting Metricool"
+    "retry_note": "Repost requested by Jorge on 2026-11-29 after reconnecting Metricool",
+    "instagram_url": "https://www.instagram.com/reel/DgV3NnrBZ1Z/",
+    "facebook_url": "https://facebook.com/reel/1148828341076494",
+    "published_at": "2026-11-29T16:05:00-06:00",
+    "publish_note": "Metricool (repost uuid) shows both providers PUBLISHED with public URLs; reel not yet in IG reels analytics at 2026-11-29 23:40 ET (sync lag); published_at is the scheduled time"
   },
   {
     "word": "curmudgeon",
