@@ -487,7 +487,7 @@
     "word": "curmudgeon",
     "date": "2026-11-30",
     "number": 26,
-    "posted": "scheduled",
+    "posted": "failed",
     "hook_style": "relatable",
     "hook": "When someone hates every new song on the radio 📻",
     "caption": "When someone hates every new song on the radio 📻\n\nGuess before the reveal 👀 A, B or C?\n\nFollow @canyouguessthisword for tomorrow's word\n\n#wordoftheday #vocabulary #englishwords #learnenglish #family",
@@ -499,7 +499,9 @@
     "format": "v3-5.4s",
     "rerendered": "2026-11-23",
     "planner_url": "https://app.metricool.com/planner/calendar?blogId=7951497&openWithPostUuid=1821940018079154795",
-    "ab_test": "v3-vs-v2 (from 2026-11-24)"
+    "ab_test": "v3-vs-v2 (from 2026-11-24)",
+    "failed_reason": "Metricool shows both providers ERROR at 2026-11-30 10:00 CST: Instagram \"Instagram was disconnected\"; Facebook \"No Facebook page connected\"",
+    "failed_checked": "2026-12-01T04:40:00Z"
   },
   {
     "word": "schadenfreude",

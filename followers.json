@@ -122,5 +122,12 @@
     "instagram_gained": 0,
     "instagram_lost": 0,
     "note": "IGEV01 not yet returned for 2026-11-29 (latest value 10 on 2026-11-28); carried 10; IGEV43/44 returned 0/0. IGEV01 for 2026-11-28 now returns 10 (Instagram reconnected)"
+  },
+  {
+    "date": "2026-11-30",
+    "instagram_followers": 10,
+    "instagram_gained": null,
+    "instagram_lost": null,
+    "note": "IGEV01/43/44 returned 0/0/0 for 2026-11-30 because Instagram is disconnected in Metricool (brand has no Instagram network); 0 followers is not real, carried 10 from 2026-11-28/29; gained/lost unknown"
   }
 ]
