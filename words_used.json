@@ -507,7 +507,7 @@
     "word": "schadenfreude",
     "date": "2026-12-01",
     "number": 27,
-    "posted": "scheduled",
+    "posted": "failed",
     "hook_style": "surprise",
     "hook": "This sounds like a German dessert. It's not 🍰",
     "caption": "This sounds like a German dessert. It's not 🍰\n\nGuess before the reveal 👀 A, B or C?\n\nFollow @canyouguessthisword for tomorrow's word\n\n#wordoftheday #vocabulary #englishwords #learnenglish #german",
@@ -519,7 +519,10 @@
     "format": "v2-6.6s",
     "rerendered": "2026-11-19",
     "planner_url": "https://app.metricool.com/planner/calendar?blogId=7951497&openWithPostUuid=6753073901820985610",
-    "ab_test": "v3-vs-v2 (from 2026-11-24)"
+    "ab_test": "v3-vs-v2 (from 2026-11-24)",
+    "facebook_url": "https://facebook.com/reel/4212046632428328",
+    "failed_reason": "Metricool at 2026-12-01 10:00 CST: Instagram ERROR \"Instagram was disconnected\" (not posted to Instagram); Facebook PUBLISHED (https://facebook.com/reel/4212046632428328)",
+    "failed_checked": "2026-12-02T04:45:00Z"
   },
   {
     "word": "serendipity",
