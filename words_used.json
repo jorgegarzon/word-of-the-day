@@ -528,7 +528,7 @@
     "word": "serendipity",
     "date": "2026-12-02",
     "number": 28,
-    "posted": "scheduled",
+    "posted": "published",
     "hook_style": "surprise",
     "hook": "This sounds like a party dip. It's not 🥣",
     "caption": "This sounds like a party dip. It's not 🥣\n\nGuess before the reveal 👀 A, B or C?\n\nFollow @canyouguessthisword for tomorrow's word\n\n#wordoftheday #vocabulary #englishwords #learnenglish #luck",
@@ -540,7 +540,11 @@
     "format": "v3-5.4s",
     "rerendered": "2026-11-23",
     "planner_url": "https://app.metricool.com/planner/calendar?blogId=7951497&openWithPostUuid=4164229328198453163",
-    "ab_test": "v3-vs-v2 (from 2026-11-24)"
+    "ab_test": "v3-vs-v2 (from 2026-11-24)",
+    "instagram_url": "https://www.instagram.com/reel/Dgc8ZNfTJ4F/",
+    "facebook_url": "https://facebook.com/reel/1719211113055005",
+    "published_at": "2026-12-02T10:00:00-06:00",
+    "publish_note": "Metricool shows both providers PUBLISHED with public URLs; reel not yet in IG/FB reels analytics at 2026-12-02 23:40 ET (sync lag); published_at is the scheduled time"
   },
   {
     "word": "quidnunc",
