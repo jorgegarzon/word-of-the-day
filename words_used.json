@@ -550,7 +550,7 @@
     "word": "quidnunc",
     "date": "2026-12-03",
     "number": 29,
-    "posted": "scheduled",
+    "posted": "published",
     "hook_style": "challenge",
     "hook": "Bet you know someone exactly like this 👀",
     "caption": "Bet you know someone exactly like this 👀\n\nGuess before the reveal 👀 A, B or C?\n\nFollow @canyouguessthisword for tomorrow's word\n\n#wordoftheday #vocabulary #englishwords #learnenglish #gossip",
@@ -562,7 +562,11 @@
     "format": "v2-6.6s",
     "rerendered": "2026-11-19",
     "planner_url": "https://app.metricool.com/planner/calendar?blogId=7951497&openWithPostUuid=-5675413933685715435",
-    "ab_test": "v3-vs-v2 (from 2026-11-24)"
+    "ab_test": "v3-vs-v2 (from 2026-11-24)",
+    "instagram_url": "https://www.instagram.com/reel/DgfhC2GvIzW/",
+    "facebook_url": "https://facebook.com/reel/1161428179711047",
+    "published_at": "2026-12-03T10:00:00-06:00",
+    "publish_note": "Metricool shows both providers PUBLISHED with public URLs; reel not yet in IG/FB reels analytics at 2026-12-03 23:40 ET (sync lag); published_at is the scheduled time"
   },
   {
     "word": "balderdash",
