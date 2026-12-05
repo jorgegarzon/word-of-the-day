@@ -10,22 +10,22 @@
       "reach": 109,
       "likes": 2,
       "comments": 1,
+      "comments_ext": 0,
       "shares": 1,
       "saves": 0,
-      "follows": null,
       "avg_watch_time": 5.927,
-      "note": "follows not available per reel in Metricool; comments_ext excludes our own first comment",
-      "view_rate": 25.2,
       "skip_rate": 74.8,
-      "comments_ext": 0
+      "view_rate": 25.2,
+      "follows": null,
+      "note": "follows not available per reel in Metricool; comments_ext excludes our own first comment"
     },
     "facebook": null,
     "tiktok": null,
     "score": 23.27,
     "provisional": false,
     "low_sample": false,
-    "age_days": 26,
-    "updated": "2026-12-04T04:45:00Z"
+    "age_days": 27,
+    "updated": "2026-12-05T04:45:00Z"
   },
   {
     "word": "petrichor",
@@ -38,14 +38,14 @@
       "reach": 157,
       "likes": 2,
       "comments": 1,
+      "comments_ext": 0,
       "shares": 0,
       "saves": 1,
-      "follows": null,
       "avg_watch_time": 5.885,
-      "note": "follows not available per reel in Metricool; comments_ext excludes our own first comment",
-      "view_rate": 15.4,
       "skip_rate": 84.6,
-      "comments_ext": 0
+      "view_rate": 15.4,
+      "follows": null,
+      "note": "follows not available per reel in Metricool; comments_ext excludes our own first comment"
     },
     "facebook": {
       "url": "https://facebook.com/reel/1480985623945029",
@@ -59,8 +59,8 @@
     "score": 17.13,
     "provisional": false,
     "low_sample": false,
-    "age_days": 25,
-    "updated": "2026-12-04T04:45:00Z"
+    "age_days": 26,
+    "updated": "2026-12-05T04:45:00Z"
   },
   {
     "word": "flabbergasted",
@@ -73,14 +73,14 @@
       "reach": 107,
       "likes": 1,
       "comments": 1,
+      "comments_ext": 0,
       "shares": 0,
       "saves": 0,
-      "follows": null,
       "avg_watch_time": 2.814,
-      "note": "follows not available per reel in Metricool; comments_ext excludes our own first comment",
-      "view_rate": 17.4,
       "skip_rate": 82.6,
-      "comments_ext": 0
+      "view_rate": 17.4,
+      "follows": null,
+      "note": "follows not available per reel in Metricool; comments_ext excludes our own first comment"
     },
     "facebook": {
       "url": "https://facebook.com/reel/29591240737137275",
@@ -94,8 +94,8 @@
     "score": 9.85,
     "provisional": false,
     "low_sample": false,
-    "age_days": 24,
-    "updated": "2026-12-04T04:45:00Z"
+    "age_days": 25,
+    "updated": "2026-12-05T04:45:00Z"
   },
   {
     "word": "bamboozle",
@@ -108,14 +108,14 @@
       "reach": 58,
       "likes": 2,
       "comments": 1,
+      "comments_ext": 0,
       "shares": 0,
       "saves": 0,
-      "follows": null,
       "avg_watch_time": 3.401,
-      "note": "follows not available per reel in Metricool; comments_ext excludes our own first comment",
-      "view_rate": 25.0,
       "skip_rate": 75.0,
-      "comments_ext": 0
+      "view_rate": 25.0,
+      "follows": null,
+      "note": "follows not available per reel in Metricool; comments_ext excludes our own first comment"
     },
     "facebook": {
       "url": "https://facebook.com/reel/1892421172127710",
@@ -129,8 +129,8 @@
     "score": 30.52,
     "provisional": false,
     "low_sample": false,
-    "age_days": 23,
-    "updated": "2026-12-04T04:45:00Z"
+    "age_days": 24,
+    "updated": "2026-12-05T04:45:00Z"
   },
   {
     "word": "skedaddle",
@@ -143,14 +143,14 @@
       "reach": 115,
       "likes": 1,
       "comments": 1,
+      "comments_ext": 0,
       "shares": 0,
       "saves": 0,
-      "follows": null,
       "avg_watch_time": 4.118,
-      "note": "follows not available per reel in Metricool; comments_ext excludes our own first comment",
-      "view_rate": 28.4,
       "skip_rate": 71.6,
-      "comments_ext": 0
+      "view_rate": 28.4,
+      "follows": null,
+      "note": "follows not available per reel in Metricool; comments_ext excludes our own first comment"
     },
     "facebook": {
       "url": "https://facebook.com/reel/2074183769917802",
@@ -164,8 +164,8 @@
     "score": 8.85,
     "provisional": false,
     "low_sample": false,
-    "age_days": 22,
-    "updated": "2026-12-04T04:45:00Z"
+    "age_days": 23,
+    "updated": "2026-12-05T04:45:00Z"
   },
   {
     "word": "shenanigans",
@@ -178,14 +178,14 @@
       "reach": 105,
       "likes": 1,
       "comments": 1,
+      "comments_ext": 0,
       "shares": 0,
       "saves": 0,
-      "follows": null,
       "avg_watch_time": 3.762,
-      "note": "follows not available per reel in Metricool; comments_ext excludes our own first comment",
-      "view_rate": 21.6,
       "skip_rate": 78.4,
-      "comments_ext": 0
+      "view_rate": 21.6,
+      "follows": null,
+      "note": "follows not available per reel in Metricool; comments_ext excludes our own first comment"
     },
     "facebook": {
       "url": "https://facebook.com/reel/1683233100042946",
@@ -199,8 +199,8 @@
     "score": 9.09,
     "provisional": false,
     "low_sample": false,
-    "age_days": 21,
-    "updated": "2026-12-04T04:45:00Z"
+    "age_days": 22,
+    "updated": "2026-12-05T04:45:00Z"
   },
   {
     "word": "dillydally",
@@ -213,14 +213,14 @@
       "reach": 108,
       "likes": 1,
       "comments": 1,
+      "comments_ext": 0,
       "shares": 0,
       "saves": 0,
-      "follows": null,
       "avg_watch_time": 3.487,
-      "note": "follows not available per reel in Metricool; comments_ext excludes our own first comment",
-      "view_rate": 26.4,
       "skip_rate": 73.6,
-      "comments_ext": 0
+      "view_rate": 26.4,
+      "follows": null,
+      "note": "follows not available per reel in Metricool; comments_ext excludes our own first comment"
     },
     "facebook": {
       "url": "https://facebook.com/reel/28316324794706952",
@@ -234,8 +234,8 @@
     "score": 9.85,
     "provisional": false,
     "low_sample": false,
-    "age_days": 20,
-    "updated": "2026-12-04T04:45:00Z"
+    "age_days": 21,
+    "updated": "2026-12-05T04:45:00Z"
   },
   {
     "word": "persnickety",
@@ -248,14 +248,14 @@
       "reach": 34,
       "likes": 1,
       "comments": 1,
+      "comments_ext": 0,
       "shares": 0,
       "saves": 0,
-      "follows": null,
       "avg_watch_time": 4.977,
-      "note": "follows not available per reel in Metricool; comments_ext excludes our own first comment",
-      "view_rate": 30.3,
       "skip_rate": 69.7,
-      "comments_ext": 0
+      "view_rate": 30.3,
+      "follows": null,
+      "note": "follows not available per reel in Metricool; comments_ext excludes our own first comment"
     },
     "facebook": {
       "url": "https://facebook.com/reel/1111958038142745",
@@ -269,8 +269,8 @@
     "score": 24.23,
     "provisional": false,
     "low_sample": true,
-    "age_days": 19,
-    "updated": "2026-12-04T04:45:00Z"
+    "age_days": 20,
+    "updated": "2026-12-05T04:45:00Z"
   },
   {
     "word": "gallivant",
@@ -283,14 +283,14 @@
       "reach": 23,
       "likes": 1,
       "comments": 1,
+      "comments_ext": 0,
       "shares": 0,
       "saves": 0,
-      "follows": null,
       "avg_watch_time": 1.343,
-      "note": "follows not available per reel in Metricool; comments_ext excludes our own first comment",
-      "view_rate": 8.7,
       "skip_rate": 91.3,
-      "comments_ext": 0
+      "view_rate": 8.7,
+      "follows": null,
+      "note": "follows not available per reel in Metricool; comments_ext excludes our own first comment"
     },
     "facebook": {
       "url": "https://facebook.com/reel/1811533903432610",
@@ -304,8 +304,8 @@
     "score": 40.25,
     "provisional": false,
     "low_sample": true,
-    "age_days": 18,
-    "updated": "2026-12-04T04:45:00Z"
+    "age_days": 19,
+    "updated": "2026-12-05T04:45:00Z"
   },
   {
     "word": "lackadaisical",
@@ -318,14 +318,14 @@
       "reach": 107,
       "likes": 2,
       "comments": 1,
+      "comments_ext": 0,
       "shares": 0,
       "saves": 0,
-      "follows": null,
       "avg_watch_time": 2.584,
-      "note": "follows not available per reel in Metricool; comments_ext excludes our own first comment",
-      "view_rate": 13.5,
       "skip_rate": 86.5,
-      "comments_ext": 0
+      "view_rate": 13.5,
+      "follows": null,
+      "note": "follows not available per reel in Metricool; comments_ext excludes our own first comment"
     },
     "facebook": {
       "url": "https://facebook.com/reel/1661268432106267",
@@ -339,8 +339,8 @@
     "score": 17.02,
     "provisional": false,
     "low_sample": false,
-    "age_days": 17,
-    "updated": "2026-12-04T04:45:00Z"
+    "age_days": 18,
+    "updated": "2026-12-05T04:45:00Z"
   },
   {
     "word": "cantankerous",
@@ -353,14 +353,14 @@
       "reach": 106,
       "likes": 1,
       "comments": 1,
+      "comments_ext": 0,
       "shares": 0,
       "saves": 0,
-      "follows": null,
       "avg_watch_time": 2.947,
-      "note": "follows not available per reel in Metricool; comments_ext excludes our own first comment",
-      "view_rate": 15.7,
       "skip_rate": 84.3,
-      "comments_ext": 0
+      "view_rate": 15.7,
+      "follows": null,
+      "note": "follows not available per reel in Metricool; comments_ext excludes our own first comment"
     },
     "facebook": {
       "url": "https://facebook.com/reel/1827879128456843",
@@ -374,8 +374,8 @@
     "score": 9.25,
     "provisional": false,
     "low_sample": false,
-    "age_days": 16,
-    "updated": "2026-12-04T04:45:00Z"
+    "age_days": 17,
+    "updated": "2026-12-05T04:45:00Z"
   },
   {
     "word": "malarkey",
@@ -388,14 +388,14 @@
       "reach": 104,
       "likes": 2,
       "comments": 1,
+      "comments_ext": 0,
       "shares": 0,
       "saves": 0,
-      "follows": null,
       "avg_watch_time": 3.942,
-      "note": "follows not available per reel in Metricool; comments_ext excludes our own first comment",
-      "view_rate": 25.7,
       "skip_rate": 74.3,
-      "comments_ext": 0
+      "view_rate": 25.7,
+      "follows": null,
+      "note": "follows not available per reel in Metricool; comments_ext excludes our own first comment"
     },
     "facebook": {
       "url": "https://facebook.com/reel/2249049439288195",
@@ -409,8 +409,8 @@
     "score": 17.87,
     "provisional": false,
     "low_sample": false,
-    "age_days": 15,
-    "updated": "2026-12-04T04:45:00Z"
+    "age_days": 16,
+    "updated": "2026-12-05T04:45:00Z"
   },
   {
     "word": "whippersnapper",
@@ -423,14 +423,14 @@
       "reach": 48,
       "likes": 1,
       "comments": 1,
+      "comments_ext": 0,
       "shares": 0,
       "saves": 0,
-      "follows": null,
       "avg_watch_time": 5.416,
-      "note": "follows not available per reel in Metricool; comments_ext excludes our own first comment",
-      "view_rate": 38.9,
       "skip_rate": 61.1,
-      "comments_ext": 0
+      "view_rate": 38.9,
+      "follows": null,
+      "note": "follows not available per reel in Metricool; comments_ext excludes our own first comment"
     },
     "facebook": {
       "url": "https://facebook.com/reel/2620492898377086",
@@ -444,8 +444,8 @@
     "score": 16.75,
     "provisional": false,
     "low_sample": false,
-    "age_days": 14,
-    "updated": "2026-12-04T04:45:00Z"
+    "age_days": 15,
+    "updated": "2026-12-05T04:45:00Z"
   },
   {
     "word": "nincompoop",
@@ -479,8 +479,8 @@
     "score": 15.39,
     "provisional": false,
     "low_sample": false,
-    "age_days": 13,
-    "updated": "2026-12-04T04:45:00Z"
+    "age_days": 14,
+    "updated": "2026-12-05T04:45:00Z"
   },
   {
     "word": "rigmarole",
@@ -514,8 +514,8 @@
     "score": 17.82,
     "provisional": false,
     "low_sample": false,
-    "age_days": 12,
-    "updated": "2026-12-04T04:45:00Z"
+    "age_days": 13,
+    "updated": "2026-12-05T04:45:00Z"
   },
   {
     "word": "hornswoggle",
@@ -549,8 +549,8 @@
     "score": 0.42,
     "provisional": false,
     "low_sample": true,
-    "age_days": 10,
-    "updated": "2026-12-04T04:45:00Z"
+    "age_days": 11,
+    "updated": "2026-12-05T04:45:00Z"
   },
   {
     "word": "hobnob",
@@ -584,8 +584,8 @@
     "score": 0.73,
     "provisional": false,
     "low_sample": false,
-    "age_days": 10,
-    "updated": "2026-12-04T04:45:00Z"
+    "age_days": 11,
+    "updated": "2026-12-05T04:45:00Z"
   },
   {
     "word": "higgledy-piggledy",
@@ -620,8 +620,8 @@
     "score": 0.15,
     "provisional": false,
     "low_sample": true,
-    "age_days": 9,
-    "updated": "2026-12-04T04:45:00Z"
+    "age_days": 10,
+    "updated": "2026-12-05T04:45:00Z"
   },
   {
     "word": "mollycoddle",
@@ -656,8 +656,8 @@
     "score": 45.89,
     "provisional": false,
     "low_sample": true,
-    "age_days": 8,
-    "updated": "2026-12-04T04:45:00Z"
+    "age_days": 9,
+    "updated": "2026-12-05T04:45:00Z"
   },
   {
     "word": "gobsmacked",
@@ -692,8 +692,8 @@
     "score": 0.49,
     "provisional": false,
     "low_sample": true,
-    "age_days": 7,
-    "updated": "2026-12-04T04:45:00Z"
+    "age_days": 8,
+    "updated": "2026-12-05T04:45:00Z"
   },
   {
     "word": "fuddy-duddy",
@@ -728,8 +728,8 @@
     "score": 33.93,
     "provisional": false,
     "low_sample": false,
-    "age_days": 6,
-    "updated": "2026-12-04T04:45:00Z"
+    "age_days": 7,
+    "updated": "2026-12-05T04:45:00Z"
   },
   {
     "word": "flibbertigibbet",
@@ -764,8 +764,8 @@
     "score": 1.16,
     "provisional": false,
     "low_sample": false,
-    "age_days": 4,
-    "updated": "2026-12-04T04:45:00Z"
+    "age_days": 5,
+    "updated": "2026-12-05T04:45:00Z"
   },
   {
     "word": "bumbershoot",
@@ -800,8 +800,8 @@
     "score": 16.58,
     "provisional": false,
     "low_sample": false,
-    "age_days": 4,
-    "updated": "2026-12-04T04:45:00Z"
+    "age_days": 5,
+    "updated": "2026-12-05T04:45:00Z"
   },
   {
     "word": "serendipity",
@@ -811,32 +811,68 @@
     "ab_test": "v3-vs-v2 (from 2026-11-24)",
     "instagram": {
       "url": "https://www.instagram.com/reel/Dgc8ZNfTJ4F/",
-      "views": 78,
-      "reach": 76,
+      "views": 82,
+      "reach": 79,
       "likes": 1,
       "comments": 1,
       "comments_ext": 0,
       "shares": 0,
       "saves": 0,
-      "avg_watch_time": 1.752,
-      "skip_rate": 81.7,
-      "view_rate": 18.3,
+      "avg_watch_time": 1.909,
+      "skip_rate": 81.1,
+      "view_rate": 18.9,
       "follows": null,
       "note": "follows not available per reel in Metricool; comments_ext excludes our own first comment"
     },
     "facebook": {
       "url": "https://facebook.com/reel/1719211113055005",
-      "views": 43,
+      "views": 46,
       "reach": 0,
       "likes": 0,
       "avg_watch_time": 1.0,
       "note": "Metricool FB reels: reach reported 0; comments/shares not exposed; not in score"
     },
     "tiktok": null,
-    "score": 13.6,
+    "score": 13.02,
     "provisional": true,
     "low_sample": false,
+    "age_days": 2,
+    "updated": "2026-12-05T04:45:00Z"
+  },
+  {
+    "word": "quidnunc",
+    "date": "2026-12-03",
+    "hook_style": "challenge",
+    "format": "v2-6.6s",
+    "ab_test": "v3-vs-v2 (from 2026-11-24)",
+    "instagram": {
+      "url": "https://www.instagram.com/reel/DgfhC2GvIzW/",
+      "views": 23,
+      "reach": 20,
+      "likes": 0,
+      "comments": 1,
+      "comments_ext": 0,
+      "shares": 0,
+      "saves": 0,
+      "avg_watch_time": 2.008,
+      "skip_rate": 95.0,
+      "view_rate": 5.0,
+      "follows": null,
+      "note": "follows not available per reel in Metricool; comments_ext excludes our own first comment"
+    },
+    "facebook": {
+      "url": "https://facebook.com/reel/1161428179711047",
+      "views": 112,
+      "reach": 0,
+      "likes": 1,
+      "avg_watch_time": 1.0,
+      "note": "Metricool FB reels: reach reported 0; comments/shares not exposed; not in score"
+    },
+    "tiktok": null,
+    "score": 0.23,
+    "provisional": true,
+    "low_sample": true,
     "age_days": 1,
-    "updated": "2026-12-04T04:45:00Z"
+    "updated": "2026-12-05T04:45:00Z"
   }
 ]

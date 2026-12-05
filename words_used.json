@@ -565,14 +565,14 @@
     "ab_test": "v3-vs-v2 (from 2026-11-24)",
     "instagram_url": "https://www.instagram.com/reel/DgfhC2GvIzW/",
     "facebook_url": "https://facebook.com/reel/1161428179711047",
-    "published_at": "2026-12-03T10:00:00-06:00",
-    "publish_note": "Metricool shows both providers PUBLISHED with public URLs; reel not yet in IG/FB reels analytics at 2026-12-03 23:40 ET (sync lag); published_at is the scheduled time"
+    "published_at": "2026-12-03T10:04:00-06:00",
+    "publish_note": "Metricool shows both providers PUBLISHED with public URLs; reel in IG/FB reels analytics as of 2026-12-04 (IG 16:04 UTC)"
   },
   {
     "word": "balderdash",
     "date": "2026-12-04",
     "number": 30,
-    "posted": "scheduled",
+    "posted": "published",
     "hook_style": "surprise",
     "hook": "This sounds like a race for bald guys. It's not 🏃",
     "caption": "This sounds like a race for bald guys. It's not 🏃\n\nGuess before the reveal 👀 A, B or C?\n\nFollow @canyouguessthisword for tomorrow's word\n\n#wordoftheday #vocabulary #englishwords #learnenglish #pizza",
@@ -584,7 +584,11 @@
     "format": "v3-5.4s",
     "rerendered": "2026-11-23",
     "planner_url": "https://app.metricool.com/planner/calendar?blogId=7951497&openWithPostUuid=-2694077323862458013",
-    "ab_test": "v3-vs-v2 (from 2026-11-24)"
+    "ab_test": "v3-vs-v2 (from 2026-11-24)",
+    "instagram_url": "https://www.instagram.com/reel/DgiFvTCSNUn/",
+    "facebook_url": "https://facebook.com/reel/2121973208436995",
+    "published_at": "2026-12-04T10:00:00-06:00",
+    "publish_note": "Metricool shows both providers PUBLISHED with public URLs; reel not yet in IG/FB reels analytics at 2026-12-04 23:40 ET (sync lag); published_at is the scheduled time"
   },
   {
     "word": "doppelganger",
