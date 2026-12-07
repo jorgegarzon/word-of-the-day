@@ -164,5 +164,12 @@
     "instagram_gained": 0,
     "instagram_lost": 0,
     "note": "IGEV01 not yet returned for 2026-12-05 (latest value 10 on 2026-12-04); carried 10; IGEV43/44 returned 0/0. No Facebook follower metric used"
+  },
+  {
+    "date": "2026-12-06",
+    "instagram_followers": 10,
+    "instagram_gained": 0,
+    "instagram_lost": 0,
+    "note": "IGEV01 not yet returned for 2026-12-06 (latest value 10 on 2026-12-05); carried 10; IGEV43/44 returned 0/0. No Facebook follower metric used"
   }
 ]

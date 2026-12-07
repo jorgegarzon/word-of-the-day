@@ -616,7 +616,7 @@
     "word": "grandiloquent",
     "date": "2026-12-06",
     "number": 32,
-    "posted": "scheduled",
+    "posted": "published",
     "hook_style": "tag",
     "hook": "Tag the friend whose toasts last 20 minutes 🥂",
     "caption": "Tag the friend whose toasts last 20 minutes 🥂\n\nGuess before the reveal 👀 A, B or C?\n\nFollow @canyouguessthisword for tomorrow's word\n\n#wordoftheday #vocabulary #englishwords #learnenglish #publicspeaking",
@@ -628,7 +628,11 @@
     "format": "v3-5.4s",
     "rerendered": "2026-11-23",
     "planner_url": "https://app.metricool.com/planner/calendar?blogId=7951497&openWithPostUuid=5282860162262912764",
-    "ab_test": "v3-vs-v2 (from 2026-11-24)"
+    "ab_test": "v3-vs-v2 (from 2026-11-24)",
+    "instagram_url": "https://www.instagram.com/reel/DgnjzwBzD9h/",
+    "facebook_url": "https://facebook.com/reel/2808191939576111",
+    "published_at": "2026-12-06T13:00:00-06:00",
+    "publish_note": "Metricool shows both providers PUBLISHED with public URLs; reel not yet in IG/FB reels analytics at 2026-12-06 23:40 ET (sync lag); published_at is the scheduled time"
   },
   {
     "word": "cacophony",
