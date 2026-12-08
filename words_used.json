@@ -638,7 +638,7 @@
     "word": "cacophony",
     "date": "2026-12-07",
     "number": 33,
-    "posted": "scheduled",
+    "posted": "published",
     "hook_style": "surprise",
     "hook": "This sounds like a bad cough. It's not 😷",
     "caption": "This sounds like a bad cough. It's not 😷\n\nGuess before the reveal 👀 A, B or C?\n\nFollow @canyouguessthisword for tomorrow's word\n\n#wordoftheday #vocabulary #englishwords #learnenglish #noise",
@@ -650,7 +650,11 @@
     "format": "v2-6.6s",
     "rerendered": "2026-11-19",
     "planner_url": "https://app.metricool.com/planner/calendar?blogId=7951497&openWithPostUuid=8553313510728745932",
-    "ab_test": "v3-vs-v2 (from 2026-11-24)"
+    "ab_test": "v3-vs-v2 (from 2026-11-24)",
+    "instagram_url": "https://www.instagram.com/reel/Dgp13d3FWcP/",
+    "facebook_url": "https://facebook.com/reel/2617694202079269",
+    "published_at": "2026-12-07T10:00:00-06:00",
+    "publish_note": "Metricool shows both providers PUBLISHED with public URLs; reel not yet in IG/FB reels analytics at 2026-12-07 23:40 ET (sync lag); published_at is the scheduled time"
   },
   {
     "word": "wanderlust",

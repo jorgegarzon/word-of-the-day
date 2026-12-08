@@ -167,9 +167,16 @@
   },
   {
     "date": "2026-12-06",
-    "instagram_followers": 10,
+    "instagram_followers": 12,
     "instagram_gained": 0,
     "instagram_lost": 0,
-    "note": "IGEV01 not yet returned for 2026-12-06 (latest value 10 on 2026-12-05); carried 10; IGEV43/44 returned 0/0. No Facebook follower metric used"
+    "note": "IGEV01 = 12 for 2026-12-06 (refreshed 2026-12-07 run; earlier carried 10); IGEV43/44 not returned for this date in refresh, kept 0/0. No Facebook follower metric used"
+  },
+  {
+    "date": "2026-12-07",
+    "instagram_followers": 12,
+    "instagram_gained": 0,
+    "instagram_lost": 0,
+    "note": "IGEV01 not yet returned for 2026-12-07 (latest value 12 on 2026-12-06); carried 12; IGEV43/44 returned 0/0. No Facebook follower metric used"
   }
 ]
