@@ -94,8 +94,8 @@
     "score": 9.85,
     "provisional": false,
     "low_sample": false,
-    "age_days": 29,
-    "updated": "2026-12-09T04:45:00Z"
+    "age_days": 30,
+    "updated": "2026-12-10T04:45:00Z"
   },
   {
     "word": "bamboozle",
@@ -129,8 +129,8 @@
     "score": 30.52,
     "provisional": false,
     "low_sample": false,
-    "age_days": 28,
-    "updated": "2026-12-09T04:45:00Z"
+    "age_days": 29,
+    "updated": "2026-12-10T04:45:00Z"
   },
   {
     "word": "skedaddle",
@@ -164,8 +164,8 @@
     "score": 8.85,
     "provisional": false,
     "low_sample": false,
-    "age_days": 27,
-    "updated": "2026-12-09T04:45:00Z"
+    "age_days": 28,
+    "updated": "2026-12-10T04:45:00Z"
   },
   {
     "word": "shenanigans",
@@ -199,8 +199,8 @@
     "score": 9.09,
     "provisional": false,
     "low_sample": false,
-    "age_days": 26,
-    "updated": "2026-12-09T04:45:00Z"
+    "age_days": 27,
+    "updated": "2026-12-10T04:45:00Z"
   },
   {
     "word": "dillydally",
@@ -234,8 +234,8 @@
     "score": 9.85,
     "provisional": false,
     "low_sample": false,
-    "age_days": 25,
-    "updated": "2026-12-09T04:45:00Z"
+    "age_days": 26,
+    "updated": "2026-12-10T04:45:00Z"
   },
   {
     "word": "persnickety",
@@ -269,8 +269,8 @@
     "score": 24.23,
     "provisional": false,
     "low_sample": true,
-    "age_days": 24,
-    "updated": "2026-12-09T04:45:00Z"
+    "age_days": 25,
+    "updated": "2026-12-10T04:45:00Z"
   },
   {
     "word": "gallivant",
@@ -304,8 +304,8 @@
     "score": 40.25,
     "provisional": false,
     "low_sample": true,
-    "age_days": 23,
-    "updated": "2026-12-09T04:45:00Z"
+    "age_days": 24,
+    "updated": "2026-12-10T04:45:00Z"
   },
   {
     "word": "lackadaisical",
@@ -339,8 +339,8 @@
     "score": 17.02,
     "provisional": false,
     "low_sample": false,
-    "age_days": 22,
-    "updated": "2026-12-09T04:45:00Z"
+    "age_days": 23,
+    "updated": "2026-12-10T04:45:00Z"
   },
   {
     "word": "cantankerous",
@@ -374,8 +374,8 @@
     "score": 9.25,
     "provisional": false,
     "low_sample": false,
-    "age_days": 21,
-    "updated": "2026-12-09T04:45:00Z"
+    "age_days": 22,
+    "updated": "2026-12-10T04:45:00Z"
   },
   {
     "word": "malarkey",
@@ -409,8 +409,8 @@
     "score": 17.87,
     "provisional": false,
     "low_sample": false,
-    "age_days": 20,
-    "updated": "2026-12-09T04:45:00Z"
+    "age_days": 21,
+    "updated": "2026-12-10T04:45:00Z"
   },
   {
     "word": "whippersnapper",
@@ -444,8 +444,8 @@
     "score": 16.75,
     "provisional": false,
     "low_sample": false,
-    "age_days": 19,
-    "updated": "2026-12-09T04:45:00Z"
+    "age_days": 20,
+    "updated": "2026-12-10T04:45:00Z"
   },
   {
     "word": "nincompoop",
@@ -479,8 +479,8 @@
     "score": 15.39,
     "provisional": false,
     "low_sample": false,
-    "age_days": 18,
-    "updated": "2026-12-09T04:45:00Z"
+    "age_days": 19,
+    "updated": "2026-12-10T04:45:00Z"
   },
   {
     "word": "rigmarole",
@@ -514,8 +514,8 @@
     "score": 17.82,
     "provisional": false,
     "low_sample": false,
-    "age_days": 17,
-    "updated": "2026-12-09T04:45:00Z"
+    "age_days": 18,
+    "updated": "2026-12-10T04:45:00Z"
   },
   {
     "word": "hornswoggle",
@@ -549,8 +549,8 @@
     "score": 0.45,
     "provisional": false,
     "low_sample": true,
-    "age_days": 16,
-    "updated": "2026-12-09T04:45:00Z"
+    "age_days": 17,
+    "updated": "2026-12-10T04:45:00Z"
   },
   {
     "word": "hobnob",
@@ -584,8 +584,8 @@
     "score": 0.73,
     "provisional": false,
     "low_sample": false,
-    "age_days": 15,
-    "updated": "2026-12-09T04:45:00Z"
+    "age_days": 16,
+    "updated": "2026-12-10T04:45:00Z"
   },
   {
     "word": "higgledy-piggledy",
@@ -595,14 +595,14 @@
     "ab_test": "v3-vs-v2 (from 2026-11-24)",
     "instagram": {
       "url": "https://www.instagram.com/reel/DgIWS93ExWQ/",
-      "views": 15,
-      "reach": 13,
+      "views": 16,
+      "reach": 14,
       "likes": 0,
       "comments": 1,
       "comments_ext": 0,
       "shares": 0,
       "saves": 0,
-      "avg_watch_time": 1.188,
+      "avg_watch_time": 1.149,
       "skip_rate": 100.0,
       "view_rate": 0.0,
       "follows": null,
@@ -617,11 +617,11 @@
       "note": "Metricool FB reels: reach reported 0; comments/shares not exposed; not in score"
     },
     "tiktok": null,
-    "score": 0.15,
+    "score": 0.16,
     "provisional": false,
     "low_sample": true,
-    "age_days": 14,
-    "updated": "2026-12-09T04:45:00Z"
+    "age_days": 15,
+    "updated": "2026-12-10T04:45:00Z"
   },
   {
     "word": "mollycoddle",
@@ -656,8 +656,8 @@
     "score": 43.02,
     "provisional": false,
     "low_sample": true,
-    "age_days": 13,
-    "updated": "2026-12-09T04:45:00Z"
+    "age_days": 14,
+    "updated": "2026-12-10T04:45:00Z"
   },
   {
     "word": "gobsmacked",
@@ -692,8 +692,8 @@
     "score": 0.49,
     "provisional": false,
     "low_sample": true,
-    "age_days": 12,
-    "updated": "2026-12-09T04:45:00Z"
+    "age_days": 13,
+    "updated": "2026-12-10T04:45:00Z"
   },
   {
     "word": "fuddy-duddy",
@@ -728,8 +728,8 @@
     "score": 33.4,
     "provisional": false,
     "low_sample": false,
-    "age_days": 11,
-    "updated": "2026-12-09T04:45:00Z"
+    "age_days": 12,
+    "updated": "2026-12-10T04:45:00Z"
   },
   {
     "word": "flibbertigibbet",
@@ -754,7 +754,7 @@
     },
     "facebook": {
       "url": "https://facebook.com/reel/1148828341076494",
-      "views": 138,
+      "views": 139,
       "reach": 0,
       "likes": 0,
       "avg_watch_time": 1.0,
@@ -764,8 +764,8 @@
     "score": 1.16,
     "provisional": false,
     "low_sample": false,
-    "age_days": 9,
-    "updated": "2026-12-09T04:45:00Z"
+    "age_days": 10,
+    "updated": "2026-12-10T04:45:00Z"
   },
   {
     "word": "bumbershoot",
@@ -800,8 +800,8 @@
     "score": 16.27,
     "provisional": false,
     "low_sample": false,
-    "age_days": 10,
-    "updated": "2026-12-09T04:45:00Z"
+    "age_days": 11,
+    "updated": "2026-12-10T04:45:00Z"
   },
   {
     "word": "serendipity",
@@ -836,8 +836,8 @@
     "score": 12.36,
     "provisional": false,
     "low_sample": false,
-    "age_days": 6,
-    "updated": "2026-12-09T04:45:00Z"
+    "age_days": 7,
+    "updated": "2026-12-10T04:45:00Z"
   },
   {
     "word": "quidnunc",
@@ -872,8 +872,8 @@
     "score": 0.27,
     "provisional": false,
     "low_sample": true,
-    "age_days": 5,
-    "updated": "2026-12-09T04:45:00Z"
+    "age_days": 6,
+    "updated": "2026-12-10T04:45:00Z"
   },
   {
     "word": "balderdash",
@@ -883,16 +883,16 @@
     "ab_test": "v3-vs-v2 (from 2026-11-24)",
     "instagram": {
       "url": "https://www.instagram.com/reel/DgiFvTCSNUn/",
-      "views": 22,
-      "reach": 17,
+      "views": 25,
+      "reach": 18,
       "likes": 0,
       "comments": 1,
       "comments_ext": 0,
       "shares": 0,
       "saves": 0,
-      "avg_watch_time": 2.387,
-      "skip_rate": 83.3,
-      "view_rate": 16.7,
+      "avg_watch_time": 2.867,
+      "skip_rate": 78.9,
+      "view_rate": 21.1,
       "follows": null,
       "note": "follows not available per reel in Metricool; comments_ext excludes our own first comment"
     },
@@ -905,11 +905,11 @@
       "note": "Metricool FB reels: reach reported 0; comments/shares not exposed; not in score"
     },
     "tiktok": null,
-    "score": 0.22,
+    "score": 0.25,
     "provisional": false,
     "low_sample": true,
-    "age_days": 4,
-    "updated": "2026-12-09T04:45:00Z"
+    "age_days": 5,
+    "updated": "2026-12-10T04:45:00Z"
   },
   {
     "word": "doppelganger",
@@ -944,8 +944,8 @@
     "score": 1.35,
     "provisional": false,
     "low_sample": false,
-    "age_days": 3,
-    "updated": "2026-12-09T04:45:00Z"
+    "age_days": 4,
+    "updated": "2026-12-10T04:45:00Z"
   },
   {
     "word": "grandiloquent",
@@ -978,10 +978,10 @@
     },
     "tiktok": null,
     "score": 0.24,
-    "provisional": true,
+    "provisional": false,
     "low_sample": true,
-    "age_days": 2,
-    "updated": "2026-12-09T04:45:00Z"
+    "age_days": 3,
+    "updated": "2026-12-10T04:45:00Z"
   },
   {
     "word": "cacophony",
@@ -1006,7 +1006,7 @@
     },
     "facebook": {
       "url": "https://facebook.com/reel/2617694202079269",
-      "views": 159,
+      "views": 160,
       "reach": 0,
       "likes": 0,
       "avg_watch_time": 1.0,
@@ -1016,7 +1016,43 @@
     "score": 0.12,
     "provisional": true,
     "low_sample": true,
+    "age_days": 2,
+    "updated": "2026-12-10T04:45:00Z"
+  },
+  {
+    "word": "wanderlust",
+    "date": "2026-12-08",
+    "hook_style": "surprise",
+    "format": "v3-5.4s",
+    "ab_test": "v3-vs-v2 (from 2026-11-24)",
+    "instagram": {
+      "url": "https://www.instagram.com/reel/DgsY41gMtRB/",
+      "views": 2,
+      "reach": 2,
+      "likes": 0,
+      "comments": 1,
+      "comments_ext": 0,
+      "shares": 0,
+      "saves": 0,
+      "avg_watch_time": 0.849,
+      "skip_rate": 100.0,
+      "view_rate": 0.0,
+      "follows": null,
+      "note": "follows not available per reel in Metricool; comments_ext excludes our own first comment"
+    },
+    "facebook": {
+      "url": "https://facebook.com/reel/29295524273434533",
+      "views": 39,
+      "reach": 0,
+      "likes": 0,
+      "avg_watch_time": 1.0,
+      "note": "Metricool FB reels: reach reported 0; comments/shares not exposed; not in score"
+    },
+    "tiktok": null,
+    "score": 0.02,
+    "provisional": true,
+    "low_sample": true,
     "age_days": 1,
-    "updated": "2026-12-09T04:45:00Z"
+    "updated": "2026-12-10T04:45:00Z"
   }
 ]
