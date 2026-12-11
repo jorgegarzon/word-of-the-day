@@ -698,13 +698,13 @@
     "instagram_url": "https://www.instagram.com/reel/Dgu9r8ohSgd/",
     "facebook_url": "https://facebook.com/reel/2579412939220683",
     "published_at": "2026-12-09T10:00:00-06:00",
-    "publish_note": "Metricool shows both providers PUBLISHED with public URLs; reel not yet in IG/FB reels analytics at 2026-12-09 23:40 ET (sync lag); published_at is the scheduled time"
+    "publish_note": "Metricool shows both providers PUBLISHED with public URLs; confirmed in IG/FB reels analytics on 2026-12-10 run"
   },
   {
     "word": "schlep",
     "date": "2026-12-10",
     "number": 36,
-    "posted": "scheduled",
+    "posted": "published",
     "hook_style": "surprise",
     "hook": "This sounds like slurping soup. It's not 🍜",
     "caption": "This sounds like slurping soup. It's not 🍜\n\nGuess before the reveal 👀 A, B or C?\n\nFollow @canyouguessthisword for tomorrow's word\n\n#wordoftheday #vocabulary #englishwords #learnenglish #groceries",
@@ -716,7 +716,11 @@
     "format": "v3-5.4s",
     "rerendered": "2026-11-23",
     "planner_url": "https://app.metricool.com/planner/calendar?blogId=7951497&openWithPostUuid=3253973822634869202",
-    "ab_test": "v3-vs-v2 (from 2026-11-24)"
+    "ab_test": "v3-vs-v2 (from 2026-11-24)",
+    "instagram_url": "https://www.instagram.com/reel/DgxifEulmbU/",
+    "facebook_url": "https://facebook.com/reel/1097196286718748",
+    "published_at": "2026-12-10T10:00:00-06:00",
+    "publish_note": "Metricool shows both providers PUBLISHED with public URLs; reel not yet in IG/FB reels analytics at 2026-12-10 23:40 ET (sync lag); published_at is the scheduled time"
   },
   {
     "word": "hoodwink",
